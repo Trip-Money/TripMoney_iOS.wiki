@@ -8,6 +8,7 @@
 ## 🟣 Team Norms
 | 📚 회의록 | [Notion](https://feather-browser-ada.notion.site/b401e241ad6c4b19972aff55ee74080a) |
 |:--:|:--:|
+| 🗂 파일 구조 |[wiki 바로가기](https://github.com/Trip-Money/TripMoney_iOS/wiki/%F0%9F%93%9A-Directory-%EA%B5%AC%EC%A1%B0) |
 | ⚒️ Code Convention | [wiki 바로가기](https://github.com/Trip-Money/TripMoney_iOS/wiki/%E2%9A%92%EF%B8%8F-Code-Convention) |
 | 📝 Commit Message Convention |[wiki 바로가기](https://github.com/Trip-Money/TripMoney_iOS/wiki/%F0%9F%93%9D-Commit-Message-Convention) |
 | 🪵 Branch Naming Convention | [wiki 바로가기](https://github.com/Trip-Money/TripMoney_iOS/wiki/%F0%9F%AA%B5-Branch-Naming-Convention)|
