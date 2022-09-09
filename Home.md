@@ -16,4 +16,4 @@
 |<img src="https://github.com/deslog.png" width="150" height="150">|<img src="https://github.com/jola7373.png" width="150" height="150">|<img src="https://github.com/GODNOEL.png" width="150" height="150">|<img src="https://github.com/keypark22.png" width="150" height="150">|
 |:-:|:-:|:-:|:-:|
 |[🐻Brown](https://github.com/deslog)|[🧧Daon](https://github.com/jola7373)|[🎤Noel](https://github.com/GODNOEL)|[🔑Key](https://github.com/keypark22)|
-| 📱iOS Developer | 💻 BE Developer | 📱 iOS Developer<br>📝 UX 기획 | 🎨 UI/UX Designer |
+| ```📱iOS Developer``` <br> ```💬Ideation``` | ```💻 BE Developer``` <br> ```💬Ideation``` | ```📱iOS Developer``` <br> ```📝UX 기획``` <br> ```💬Ideation``` |```🎨UI/UX Designer``` <br> ```💬Ideation``` |
