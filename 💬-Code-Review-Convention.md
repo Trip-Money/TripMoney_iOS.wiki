@@ -1,5 +1,7 @@
 # Code Review rule
 
+- 코드 라인수 250을 초과하지 않도록 합니다.
+- 참고한 코드라면, 코드의 출처는 꼭 남깁니다.
 - [뱅크샐러드](https://blog.banksalad.com/tech/banksalad-code-review-culture/)의 Pn rule을 적용합니다.
 - 잘짠코드는 칭찬해줍니다 ❤️‍🔥
 
